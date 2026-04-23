@@ -1,0 +1,9 @@
+# VS Code files
+.vscode/
+
+# Windows thumbnails
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
